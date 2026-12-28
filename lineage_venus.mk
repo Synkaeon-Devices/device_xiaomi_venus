@@ -12,7 +12,7 @@ $(call inherit-product, device/xiaomi/venus/device.mk)
 # Inherit some common LineageOS stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
-EVO_BUILD_TYPE := Official
+SYNK_BUILD_TYPE := Official
 TARGET_HAS_UDFPS := true
 TARGET_BUILD_APERTURE_CAMERA := false
 TARGET_INCLUDE_VIPERFX := true
